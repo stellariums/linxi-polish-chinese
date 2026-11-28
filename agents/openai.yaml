@@ -1,4 +1,4 @@
 interface:
-  display_name: "多文体中文润色"
+  display_name: "linxi-polish-chinese"
   short_description: "按用途处理中文主线、句法与多轮批注，保留事实并尊重本轮修改范围"
-  default_prompt: "使用 $polish-chinese-text 按我本轮要求审校、润色或重写这份中文，保留事实、术语与已确认改动。"
+  default_prompt: "使用 $linxi-polish-chinese 按我本轮要求审校、润色或重写这份中文，保留事实、术语与已确认改动。"
